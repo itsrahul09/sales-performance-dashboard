@@ -1,0 +1,9 @@
+sales-performance-dashboard/
+   ├── README.md
+   ├── data/
+   │   └── sales_data.xlsx (or .csv)
+   ├── dashboard/
+   │   └── sales_dashboard.pbix
+   └── screenshots/
+       ├── dashboard_overview.png
+       └── revenue_trends.png
